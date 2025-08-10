@@ -5,7 +5,7 @@ const path = require('path');
 
 const app = express();
 const PORT = 3000;
-const FLASK_BACKEND = 'http://localhost:5005';
+const FLASK_BACKEND = 'http://3.110.213.76:5004';
 
 // Middlewares
 app.use(express.static(path.join(__dirname, 'public'))); // Serve static files
